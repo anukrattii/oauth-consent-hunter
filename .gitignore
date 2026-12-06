@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+backup_logs*
+sample_logs copy*
+*.mp4

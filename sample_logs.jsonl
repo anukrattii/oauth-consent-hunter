@@ -1,0 +1,8 @@
+{"app_name":"Profile Helper","app_id":"test-001","event":"Consent to application","publisher_verified":true,"permissions":["User.Read"]}
+{"app_name":"Email Reader","app_id":"test-002","event":"Consent to application","publisher_verified":true,"permissions":["Mail.Read"]}
+{"app_name":"Unknown Mail App","app_id":"test-003","event":"Consent to application","publisher_verified":false,"permissions":["Mail.Read"]}
+{"app_name":"Fake Meeting Assistant","app_id":"test-004","event":"Consent to application","publisher_verified":false,"permissions":["Mail.Read","Directory.ReadWrite.All","offline_access"]}
+{"app_name":"Duplicate Permission App","app_id":"test-005","event":"Consent to application","publisher_verified":true,"permissions":["Mail.Read","Mail.Read","Mail.Read"]}
+THIS IS INVALID JSON
+{"app_name":"Incomplete App"}
+{"app_name":"Recovery Test App","app_id":"test-008","event":"Consent to application","publisher_verified":true,"permissions":["Mail.Send"]}
